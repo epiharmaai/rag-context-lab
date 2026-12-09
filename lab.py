@@ -262,7 +262,8 @@ class Lab:
 
     def run(self, query, strategy="rerank", *, budget=65, k=3, chunker="sentence",
             mode="compact", tenant="public", scope="*", session=None, max_rounds=3,
-            max_nodes=10):
+            max_nodes=10, measurements=None):
+        started = time.perf_counter_ns()
         if strategy not in STRATEGIES or min(budget, k, max_rounds, max_nodes) <= 0:
             raise ValueError("Unknown strategy or non-positive limit.")
         if session is not None:
@@ -287,7 +288,8 @@ class Lab:
                 self.cache.put(cache_key, indices)
             got = tuple(chunks[i] for i in indices)
             trace.append({"step":"search", "query":q, "method":method, "cached":hit,
-                          "chunks":[chunk.id for chunk in got]})
+                          "chunks":[chunk.id for chunk in got],
+                          "candidate_ids":list(dict.fromkeys(l.id for c in got for l in c.lines))})
             return tuple(chunk.lines for chunk in got)
 
         if strategy in ("long", "prefix"):
@@ -350,6 +352,12 @@ class Lab:
                                 remainder.append((line,))
                     # Move confirmed intermediate evidence ahead of noisy candidates.
                     groups.extend(direct)
+                    trace[-1]["observation"] = {
+                        "entity":entity, "relation":relation,
+                        "next_entity":next(iter(values)).casefold() if len(values) == 1 else None,
+                        "sources":[group[0].id for group in direct],
+                        "distinct_values":len(values),
+                    }
                     if len(values) != 1:
                         groups.extend(remainder)
                         break
@@ -358,7 +366,11 @@ class Lab:
         else:
             packed = pack(search(query, strategy, k), budget, query, mode)
 
+        read_started = time.perf_counter_ns()
         answer, citations, status = read(packed, query)
+        if measurements is not None:
+            measurements["retrieve_and_pack_ms"] = (read_started-started)/1e6
+            measurements["offline_read_ms"] = (time.perf_counter_ns()-read_started)/1e6
         return {"query":query, "strategy":strategy, "answer":answer, "status":status,
                 "citations":list(citations), "context_units":sum(l.units for l in packed),
                 "context":[{"id":l.id,"text":l.text} for l in packed], "trace":trace}

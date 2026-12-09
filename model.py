@@ -36,6 +36,8 @@ def generate(result, model, *, port=11434, num_ctx=8192):
         if answer is not None and not citations:
             raise ValueError("Answer lacks citations")
         return {"answer":answer, "citations":list(dict.fromkeys(citations)), "status":"model",
-                "prompt_tokens":data.get("prompt_eval_count"), "model":data.get("model", model)}
+                "prompt_tokens":data.get("prompt_eval_count"),
+                "completion_tokens":data.get("eval_count"),
+                "model":data.get("model", model)}
     except (ValueError, KeyError, TypeError, AttributeError) as exc:
         return {"answer":None, "citations":[], "status":"invalid-model-output", "error":str(exc)}

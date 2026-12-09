@@ -25,6 +25,10 @@ Deterministic reader, NumPy on CPU. “Grounded” means the expected answer **a
 
 See [the architecture decisions](docs/architecture.md), [full table](results/summary.txt), and [per-query traces](results/benchmark.json). Ablations include sentence vs. overlapping windows vs. full documents, extractive compaction, graph node budget, and adaptive turn and candidate limits.
 
+## Evaluation and observability
+
+The [evaluation report and runbook](docs/evaluation.md) isolate retrieval, packing, generation, end-to-end grounded accuracy, and agent trajectory errors. CI gates the deterministic baseline and tests two known regressions. Use `python evalops.py evaluate --gate` and inspect the [per-case report](results/layered-evaluation.json). The runbook also covers the blinded judge pilot against human RAGTruth labels and request telemetry for latency, tokens and cost.
+
 ## Run
 
 Python 3.11–3.13 and NumPy. No LLM, account, or network needed at runtime for the benchmark.
