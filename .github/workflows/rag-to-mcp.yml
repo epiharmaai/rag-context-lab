@@ -1,0 +1,101 @@
+name: RAG regression to MCP
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rag-to-mcp.yml
+      - rag_to_mcp.py
+      - rag-demo-*.json
+      - demo-requirements.txt
+      - action.yml
+      - gate.py
+      - eval_archive.py
+      - eval_mcp.py
+      - corpus.py
+      - lab.py
+      - evalops.py
+      - model.py
+      - run.py
+      - requirements.txt
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+jobs:
+  evaluate:
+    name: Gate / ${{ matrix.variant }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [control, narrow, one-round]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - name: Run real evaluator and composite gate
+        uses: ./
+        id: gate
+        continue-on-error: ${{ matrix.variant != 'control' }}
+        env:
+          RAG_DEMO_VARIANT: ${{ matrix.variant }}
+        with:
+          evaluator: rag_to_mcp.py
+          policy: rag-demo-policy.json
+          baseline: rag-demo-baseline.json
+          artifact-name: rag-demo-${{ matrix.variant }}
+      - name: Assert gate exit and intended failure
+        if: ${{ !cancelled() }}
+        env:
+          VARIANT: ${{ matrix.variant }}
+          OUTCOME: ${{ steps.gate.outcome }}
+          REPORT_DIR: ${{ steps.gate.outputs.report-dir }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from rag_to_mcp import verify_artifact
+
+          variant = os.environ["VARIANT"]
+          expected = "success" if variant == "control" else "failure"
+          assert os.environ["OUTCOME"] == expected, (variant, os.environ["OUTCOME"])
+          assert os.environ["REPORT_DIR"], "composite action did not return a report"
+          verify_artifact(variant, artifact_dir=Path(os.environ["REPORT_DIR"]))
+          PY
+  inspect:
+    name: Download artifacts and compare over MCP stdio
+    needs: evaluate
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r demo-requirements.txt
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: rag-demo-*
+          path: ${{ runner.temp }}/rag-downloads
+      - name: Replay downloaded metric envelopes unchanged
+        env:
+          DOWNLOADS: ${{ runner.temp }}/rag-downloads
+          ARCHIVE: ${{ runner.temp }}/rag-archive
+        run: |
+          python rag_to_mcp.py --inspect "$DOWNLOADS" --archive "$ARCHIVE"
+          cat "$ARCHIVE/triage.md" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: mcp-triage
+          path: ${{ runner.temp }}/rag-archive
+          if-no-files-found: error
+          retention-days: 7
