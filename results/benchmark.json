@@ -9189,6 +9189,11 @@
                 "atlas/4",
                 "rollout/2",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "rollout:3",
+                "mint:3"
               ]
             }
           ]
@@ -9239,6 +9244,11 @@
                 "nova/2",
                 "nova/0",
                 "rollout/2"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "nova:1",
+                "rollout:3"
               ]
             }
           ]
@@ -9289,6 +9299,11 @@
                 "mint/1",
                 "mint/0",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "mint:1",
+                "mint:3"
               ]
             }
           ]
@@ -9339,6 +9354,11 @@
                 "basalt/0",
                 "cedar/0",
                 "indigo/0"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "cedar:1",
+                "indigo:1"
               ]
             }
           ]
@@ -9387,6 +9407,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "atlas:1"
               ]
             }
           ]
@@ -9435,6 +9460,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1"
               ]
             }
           ]
@@ -9485,6 +9515,11 @@
                 "quill/2",
                 "quill/0",
                 "rollout/2"
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "quill:1",
+                "rollout:3"
               ]
             }
           ]
@@ -9535,6 +9570,11 @@
                 "topaz/0",
                 "kestrel/0",
                 "indigo/0"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "kestrel:1",
+                "indigo:1"
               ]
             }
           ]
@@ -9586,6 +9626,11 @@
                 "security/0",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "atlas:1",
+                "atlas:5"
               ]
             }
           ]
@@ -9637,6 +9682,11 @@
                 "security/0",
                 "quill/0",
                 "quill/2"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "quill:1",
+                "quill:3"
               ]
             }
           ]
@@ -9689,6 +9739,11 @@
                 "mint/0",
                 "mint/2",
                 "mint/1"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:3",
+                "mint:2"
               ]
             }
           ]
@@ -9741,6 +9796,11 @@
                 "nova/0",
                 "nova/2",
                 "nova/1"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:3",
+                "nova:2"
               ]
             }
           ]
@@ -9793,6 +9853,11 @@
                 "contact/0",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "atlas:1",
+                "atlas:5"
               ]
             }
           ]
@@ -9845,6 +9910,11 @@
                 "quill/0",
                 "quill/2",
                 "quill/1"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:3",
+                "quill:2"
               ]
             }
           ]
@@ -9891,6 +9961,11 @@
                 "atlas/2",
                 "mint/1",
                 "nova/1"
+              ],
+              "candidate_ids": [
+                "atlas:3",
+                "mint:2",
+                "nova:2"
               ]
             }
           ]
@@ -9937,6 +10012,11 @@
                 "security/1",
                 "mint/0",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "security:2",
+                "mint:1",
+                "mint:3"
               ]
             }
           ]
@@ -9989,6 +10069,11 @@
                 "quill/1",
                 "quill-extension/0",
                 "quill/0"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "quill:1"
               ]
             }
           ]
@@ -10035,6 +10120,11 @@
                 "atlas/0",
                 "saffron/0",
                 "saffron-alias/0"
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "saffron:1",
+                "saffron-alias:1"
               ]
             }
           ]
@@ -10087,6 +10177,11 @@
                 "atlas/4",
                 "atlas/2",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "atlas:3",
+                "mint:3"
               ]
             }
           ]
@@ -10137,6 +10232,11 @@
                 "nova/2",
                 "nova/1",
                 "quill/1"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "nova:2",
+                "quill:2"
               ]
             }
           ]
@@ -10187,6 +10287,11 @@
                 "mint/1",
                 "noise-00/1",
                 "noise-01/1"
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2"
               ]
             }
           ]
@@ -10237,6 +10342,11 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
               ]
             }
           ]
@@ -10285,6 +10395,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "saffron-alias/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "saffron-alias:1"
               ]
             }
           ]
@@ -10333,6 +10448,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "saffron-alias/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "saffron-alias:1"
               ]
             }
           ]
@@ -10383,6 +10503,11 @@
                 "quill/2",
                 "mint/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -10433,6 +10558,11 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
               ]
             }
           ]
@@ -10482,6 +10612,11 @@
                 "atlas/5",
                 "rollout/1",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "atlas:6",
+                "rollout:2",
+                "contact:1"
               ]
             }
           ]
@@ -10531,6 +10666,11 @@
                 "security/0",
                 "change-note/0",
                 "alerts/1"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "change-note:1",
+                "alerts:2"
               ]
             }
           ]
@@ -10581,6 +10721,11 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
               ]
             }
           ]
@@ -10631,6 +10776,11 @@
                 "nova/2",
                 "nova/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "nova:2",
+                "nova-policy:1"
               ]
             }
           ]
@@ -10681,6 +10831,11 @@
                 "contact/0",
                 "atlas/4",
                 "atlas/2"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "atlas:5",
+                "atlas:3"
               ]
             }
           ]
@@ -10731,6 +10886,11 @@
                 "noise-00/1",
                 "noise-01/1",
                 "noise-02/1"
+              ],
+              "candidate_ids": [
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2"
               ]
             }
           ]
@@ -10777,6 +10937,11 @@
                 "noise-00/1",
                 "noise-01/1",
                 "noise-02/1"
+              ],
+              "candidate_ids": [
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2"
               ]
             }
           ]
@@ -10823,6 +10988,11 @@
                 "security/1",
                 "security/0",
                 "change-note/0"
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1"
               ]
             }
           ]
@@ -10875,6 +11045,11 @@
                 "quill/1",
                 "quill-extension/0",
                 "mint/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2"
               ]
             }
           ]
@@ -10921,6 +11096,11 @@
                 "mint/2",
                 "quill/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -10973,6 +11153,11 @@
                 "atlas/4",
                 "mint/2",
                 "rollout/2"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "mint:3",
+                "rollout:3"
               ]
             }
           ]
@@ -11023,6 +11208,11 @@
                 "nova/2",
                 "nova/1",
                 "quill/2"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "nova:2",
+                "quill:3"
               ]
             }
           ]
@@ -11073,6 +11263,11 @@
                 "mint/1",
                 "noise-00/1",
                 "noise-01/1"
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2"
               ]
             }
           ]
@@ -11123,6 +11318,11 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
               ]
             }
           ]
@@ -11171,6 +11371,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "atlas:1"
               ]
             }
           ]
@@ -11219,6 +11424,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1"
               ]
             }
           ]
@@ -11269,6 +11479,11 @@
                 "quill/2",
                 "mint/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -11319,6 +11534,11 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
               ]
             }
           ]
@@ -11370,6 +11590,11 @@
                 "atlas/0",
                 "rollout/1",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "rollout:2",
+                "contact:1"
               ]
             }
           ]
@@ -11421,6 +11646,11 @@
                 "security/0",
                 "quill/1",
                 "quill/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "quill:2",
+                "quill:1"
               ]
             }
           ]
@@ -11471,6 +11701,11 @@
                 "mint/2",
                 "topaz/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "topaz:1",
+                "basalt:1"
               ]
             }
           ]
@@ -11523,6 +11758,11 @@
                 "nova/2",
                 "nova/0",
                 "nova/1"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "nova:1",
+                "nova:2"
               ]
             }
           ]
@@ -11573,6 +11813,11 @@
                 "contact/0",
                 "atlas/4",
                 "atlas/2"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "atlas:5",
+                "atlas:3"
               ]
             }
           ]
@@ -11623,6 +11868,11 @@
                 "noise-00/1",
                 "noise-01/1",
                 "noise-02/1"
+              ],
+              "candidate_ids": [
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2"
               ]
             }
           ]
@@ -11669,6 +11919,11 @@
                 "noise-00/1",
                 "noise-01/1",
                 "noise-02/1"
+              ],
+              "candidate_ids": [
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2"
               ]
             }
           ]
@@ -11715,6 +11970,11 @@
                 "security/1",
                 "security/0",
                 "change-note/0"
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1"
               ]
             }
           ]
@@ -11767,6 +12027,11 @@
                 "quill/1",
                 "quill-extension/0",
                 "mint/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2"
               ]
             }
           ]
@@ -11813,6 +12078,11 @@
                 "mint/2",
                 "quill/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -11865,6 +12135,11 @@
                 "atlas/4",
                 "rollout/2",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "rollout:3",
+                "mint:3"
               ]
             }
           ]
@@ -11915,6 +12190,11 @@
                 "nova/2",
                 "quill/2",
                 "mint/2"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "quill:3",
+                "mint:3"
               ]
             }
           ]
@@ -11965,6 +12245,11 @@
                 "mint/1",
                 "noise-00/1",
                 "noise-01/1"
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2"
               ]
             }
           ]
@@ -12015,6 +12300,11 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
               ]
             }
           ]
@@ -12063,6 +12353,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1"
               ]
             }
           ]
@@ -12111,6 +12406,11 @@
                 "alerts/0",
                 "saffron-alias/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1"
               ]
             }
           ]
@@ -12161,6 +12461,11 @@
                 "quill/2",
                 "mint/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -12211,6 +12516,11 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
               ]
             }
           ]
@@ -12262,6 +12572,11 @@
                 "security/0",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "atlas:1",
+                "atlas:5"
               ]
             }
           ]
@@ -12313,6 +12628,11 @@
                 "security/0",
                 "quill/0",
                 "quill/2"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "quill:1",
+                "quill:3"
               ]
             }
           ]
@@ -12365,6 +12685,11 @@
                 "mint/0",
                 "mint/2",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:3",
+                "topaz:1"
               ]
             }
           ]
@@ -12417,6 +12742,11 @@
                 "nova/0",
                 "nova/2",
                 "nova/1"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:3",
+                "nova:2"
               ]
             }
           ]
@@ -12467,6 +12797,11 @@
                 "contact/0",
                 "topaz/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "topaz:1",
+                "basalt:1"
               ]
             }
           ]
@@ -12519,6 +12854,11 @@
                 "quill/0",
                 "topaz/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "topaz:1",
+                "basalt:1"
               ]
             }
           ]
@@ -12565,6 +12905,11 @@
                 "quill/1",
                 "quill-extension/0",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "noise-00:2"
               ]
             }
           ]
@@ -12611,6 +12956,11 @@
                 "security/1",
                 "security/0",
                 "change-note/0"
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1"
               ]
             }
           ]
@@ -12663,6 +13013,11 @@
                 "quill/1",
                 "quill-extension/0",
                 "mint/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2"
               ]
             }
           ]
@@ -12709,6 +13064,11 @@
                 "mint/2",
                 "quill/2",
                 "noise-00/1"
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2"
               ]
             }
           ]
@@ -13613,7 +13973,21 @@
                 "atlas/4",
                 "rollout/2",
                 "mint/2"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "rollout:3",
+                "mint:3"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "code",
+                "next_entity": "ax-17",
+                "sources": [
+                  "atlas:5"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13655,7 +14029,21 @@
                 "nova/2",
                 "quill/2",
                 "mint/2"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "quill:3",
+                "mint:3"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "code",
+                "next_entity": "nv-44",
+                "sources": [
+                  "nova:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13697,7 +14085,21 @@
                 "mint/1",
                 "noise-00/1",
                 "noise-01/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "retry",
+                "next_entity": "36 minutes",
+                "sources": [
+                  "mint:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13739,7 +14141,21 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "basalt",
+                "relation": "channel",
+                "next_entity": "#basalt-watch",
+                "sources": [
+                  "basalt:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13781,7 +14197,21 @@
                 "atlas/2",
                 "mint/1",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:3",
+                "mint:2",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "retry",
+                "next_entity": "14 minutes",
+                "sources": [
+                  "atlas:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13823,7 +14253,21 @@
                 "nova/1",
                 "quill/1",
                 "mint/1"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:2",
+                "quill:2",
+                "mint:2"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "retry",
+                "next_entity": "22 minutes",
+                "sources": [
+                  "nova:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13865,7 +14309,21 @@
                 "quill/2",
                 "mint/2",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "code",
+                "next_entity": "ql-82",
+                "sources": [
+                  "quill:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13907,7 +14365,21 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "topaz",
+                "relation": "channel",
+                "next_entity": "#topaz-triage",
+                "sources": [
+                  "topaz:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -13955,7 +14427,21 @@
                 "atlas/0",
                 "mint/0",
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "mint:1",
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -13966,7 +14452,21 @@
                 "saffron/0",
                 "atlas/0",
                 "saffron-alias/0"
-              ]
+              ],
+              "candidate_ids": [
+                "saffron:1",
+                "atlas:1",
+                "saffron-alias:1"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "saffron:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14014,7 +14514,21 @@
                 "quill/0",
                 "quill/2",
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:3",
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14025,7 +14539,21 @@
                 "cedar/0",
                 "quill/0",
                 "kestrel/0"
-              ]
+              ],
+              "candidate_ids": [
+                "cedar:1",
+                "quill:1",
+                "kestrel:1"
+              ],
+              "observation": {
+                "entity": "cedar",
+                "relation": "owner",
+                "next_entity": "basalt",
+                "sources": [
+                  "cedar:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14079,7 +14607,21 @@
                 "mint/0",
                 "mint/2",
                 "rollout/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:3",
+                "rollout:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "uses",
+                "next_entity": "kestrel",
+                "sources": [
+                  "mint:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14090,7 +14632,21 @@
                 "kestrel/0",
                 "mint/0",
                 "saffron/0"
-              ]
+              ],
+              "candidate_ids": [
+                "kestrel:1",
+                "mint:1",
+                "saffron:1"
+              ],
+              "observation": {
+                "entity": "kestrel",
+                "relation": "owner",
+                "next_entity": "topaz",
+                "sources": [
+                  "kestrel:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14101,7 +14657,21 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "topaz",
+                "relation": "channel",
+                "next_entity": "#topaz-triage",
+                "sources": [
+                  "topaz:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14155,7 +14725,21 @@
                 "nova/0",
                 "nova/2",
                 "nova/1"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:3",
+                "nova:2"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "uses",
+                "next_entity": "juniper",
+                "sources": [
+                  "nova:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14166,7 +14750,21 @@
                 "juniper/0",
                 "nova/0",
                 "cedar/0"
-              ]
+              ],
+              "candidate_ids": [
+                "juniper:1",
+                "nova:1",
+                "cedar:1"
+              ],
+              "observation": {
+                "entity": "juniper",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "juniper:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14177,7 +14775,21 @@
                 "indigo/0",
                 "saffron/0",
                 "juniper/0"
-              ]
+              ],
+              "candidate_ids": [
+                "indigo:1",
+                "saffron:1",
+                "juniper:1"
+              ],
+              "observation": {
+                "entity": "indigo",
+                "relation": "channel",
+                "next_entity": "#indigo-duty",
+                "sources": [
+                  "indigo:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14231,7 +14843,21 @@
                 "atlas/0",
                 "mint/0",
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "mint:1",
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14242,7 +14868,21 @@
                 "saffron/0",
                 "atlas/0",
                 "saffron-alias/0"
-              ]
+              ],
+              "candidate_ids": [
+                "saffron:1",
+                "atlas:1",
+                "saffron-alias:1"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "saffron:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14253,7 +14893,21 @@
                 "indigo/0",
                 "saffron/0",
                 "juniper/0"
-              ]
+              ],
+              "candidate_ids": [
+                "indigo:1",
+                "saffron:1",
+                "juniper:1"
+              ],
+              "observation": {
+                "entity": "indigo",
+                "relation": "channel",
+                "next_entity": "#indigo-duty",
+                "sources": [
+                  "indigo:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14307,7 +14961,21 @@
                 "quill/0",
                 "quill/2",
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:3",
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14318,7 +14986,21 @@
                 "cedar/0",
                 "quill/0",
                 "kestrel/0"
-              ]
+              ],
+              "candidate_ids": [
+                "cedar:1",
+                "quill:1",
+                "kestrel:1"
+              ],
+              "observation": {
+                "entity": "cedar",
+                "relation": "owner",
+                "next_entity": "basalt",
+                "sources": [
+                  "cedar:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -14329,7 +15011,21 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "basalt",
+                "relation": "channel",
+                "next_entity": "#basalt-watch",
+                "sources": [
+                  "basalt:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -14375,7 +15071,19 @@
                 "quill/1",
                 "quill-extension/0",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "vega",
+                "relation": "retry",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -14421,7 +15129,19 @@
                 "security/1",
                 "security/0",
                 "change-note/0"
-              ]
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "key",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -14473,7 +15193,22 @@
                 "quill/1",
                 "quill-extension/0",
                 "mint/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "retry",
+                "next_entity": null,
+                "sources": [
+                  "quill:2",
+                  "quill-extension:1"
+                ],
+                "distinct_values": 2
+              }
             }
           ]
         }
@@ -14519,7 +15254,19 @@
                 "mint/2",
                 "quill/2",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "code",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -14579,6 +15326,13 @@
                 "atlas/4",
                 "atlas/3",
                 "rollout/1"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "atlas:6",
+                "atlas:4",
+                "rollout:2",
+                "rollout:3"
               ]
             }
           ]
@@ -14637,6 +15391,13 @@
                 "nova/1",
                 "nova/0",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "nova:2",
+                "nova:3",
+                "nova:1",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -14695,6 +15456,13 @@
                 "mint/0",
                 "mint/1",
                 "rollout/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2"
               ]
             }
           ]
@@ -14745,6 +15513,11 @@
                 "basalt/0",
                 "cedar/0",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "cedar:1",
+                "topaz:1"
               ]
             }
           ]
@@ -14805,6 +15578,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -14865,6 +15646,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -14923,6 +15712,13 @@
                 "quill/1",
                 "quill/0",
                 "quill-extension/0"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill:3",
+                "quill:1",
+                "quill-extension:1",
+                "quill-extension:2"
               ]
             }
           ]
@@ -14973,6 +15769,11 @@
                 "topaz/0",
                 "kestrel/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "kestrel:1",
+                "basalt:1"
               ]
             }
           ]
@@ -15036,6 +15837,14 @@
                 "security/0",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "atlas:1",
+                "atlas:2",
+                "atlas:5",
+                "atlas:6"
               ]
             }
           ]
@@ -15095,6 +15904,13 @@
                 "security/0",
                 "quill/0",
                 "quill/1"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "quill:1",
+                "quill:2",
+                "quill:3"
               ]
             }
           ]
@@ -15155,6 +15971,13 @@
                 "mint/0",
                 "mint/1",
                 "rollout/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2"
               ]
             }
           ]
@@ -15215,6 +16038,13 @@
                 "nova/0",
                 "nova/1",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:2",
+                "nova:3",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -15279,6 +16109,14 @@
                 "contact/0",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "contact:2",
+                "atlas:1",
+                "atlas:2",
+                "atlas:5",
+                "atlas:6"
               ]
             }
           ]
@@ -15339,6 +16177,13 @@
                 "quill/0",
                 "quill/1",
                 "quill-extension/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2"
               ]
             }
           ]
@@ -15397,6 +16242,14 @@
                 "mint/0",
                 "nova/0",
                 "quill/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "nova:1",
+                "nova:2",
+                "quill:1",
+                "quill:2"
               ]
             }
           ]
@@ -15455,6 +16308,14 @@
                 "security/0",
                 "change-note/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "change-note:1",
+                "change-note:2",
+                "mint:1",
+                "mint:2"
               ]
             }
           ]
@@ -15515,6 +16376,13 @@
                 "quill/0",
                 "quill/1",
                 "quill-extension/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2"
               ]
             }
           ]
@@ -15573,6 +16441,14 @@
                 "saffron/0",
                 "saffron-alias/0",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "saffron:1",
+                "saffron:2",
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "atlas:1",
+                "atlas:2"
               ]
             }
           ]
@@ -15631,6 +16507,19 @@
                 "rollout/0",
                 "atlas/0",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6",
+                "contact:1",
+                "contact:2"
               ]
             }
           ]
@@ -15701,6 +16590,16 @@
                 "nova/0",
                 "nova-policy/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:2",
+                "nova:3",
+                "nova-policy:1",
+                "nova-policy:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -15763,6 +16662,17 @@
                 "mint/0",
                 "rollout/0",
                 "nova/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "nova:1",
+                "nova:2",
+                "nova:3"
               ]
             }
           ]
@@ -15821,6 +16731,13 @@
                 "basalt/0",
                 "topaz/0",
                 "noise-00/0"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "noise-00:1",
+                "noise-00:2",
+                "noise-00:3"
               ]
             }
           ]
@@ -15881,6 +16798,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "contact:1",
+                "contact:2"
               ]
             }
           ]
@@ -15941,6 +16866,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -16011,6 +16944,16 @@
                 "quill/0",
                 "quill-extension/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -16061,6 +17004,11 @@
                 "topaz/0",
                 "kestrel/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "kestrel:1",
+                "basalt:1"
               ]
             }
           ]
@@ -16114,6 +17062,15 @@
                 "security/0",
                 "contact/0",
                 "rollout/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "contact:1",
+                "contact:2",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3"
               ]
             }
           ]
@@ -16181,6 +17138,15 @@
                 "security/0",
                 "quill/0",
                 "quill-extension/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2"
               ]
             }
           ]
@@ -16249,6 +17215,15 @@
                 "mint/0",
                 "rollout/0",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "topaz:1"
               ]
             }
           ]
@@ -16313,6 +17288,14 @@
                 "nova/0",
                 "nova-policy/0",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:2",
+                "nova:3",
+                "nova-policy:1",
+                "nova-policy:2",
+                "topaz:1"
               ]
             }
           ]
@@ -16371,6 +17354,19 @@
                 "contact/0",
                 "rollout/0",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "contact:2",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6"
               ]
             }
           ]
@@ -16435,6 +17431,14 @@
                 "quill/0",
                 "quill-extension/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "basalt:1"
               ]
             }
           ]
@@ -16481,6 +17485,17 @@
                 "noise-00/0",
                 "noise-01/0",
                 "noise-02/0"
+              ],
+              "candidate_ids": [
+                "noise-00:1",
+                "noise-00:2",
+                "noise-00:3",
+                "noise-01:1",
+                "noise-01:2",
+                "noise-01:3",
+                "noise-02:1",
+                "noise-02:2",
+                "noise-02:3"
               ]
             }
           ]
@@ -16535,6 +17550,15 @@
                 "security/0",
                 "mint/0",
                 "change-note/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "change-note:1",
+                "change-note:2"
               ]
             }
           ]
@@ -16607,6 +17631,16 @@
                 "quill/0",
                 "quill-extension/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -16665,6 +17699,18 @@
                 "atlas/0",
                 "saffron/0",
                 "saffron-alias/0"
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6",
+                "saffron:1",
+                "saffron:2",
+                "saffron-alias:1",
+                "saffron-alias:2"
               ]
             }
           ]
@@ -16733,6 +17779,19 @@
                 "rollout/0",
                 "atlas/0",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6",
+                "contact:1",
+                "contact:2"
               ]
             }
           ]
@@ -16803,6 +17862,16 @@
                 "nova/0",
                 "nova-policy/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:2",
+                "nova:3",
+                "nova-policy:1",
+                "nova-policy:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -16869,6 +17938,17 @@
                 "mint/0",
                 "rollout/0",
                 "nova/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "nova:1",
+                "nova:2",
+                "nova:3"
               ]
             }
           ]
@@ -16927,6 +18007,13 @@
                 "basalt/0",
                 "topaz/0",
                 "noise-00/0"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "noise-00:1",
+                "noise-00:2",
+                "noise-00:3"
               ]
             }
           ]
@@ -16987,6 +18074,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "contact:1",
+                "contact:2"
               ]
             }
           ]
@@ -17047,6 +18142,14 @@
                 "saffron-alias/0",
                 "alerts/0",
                 "nova-policy/0"
+              ],
+              "candidate_ids": [
+                "saffron-alias:1",
+                "saffron-alias:2",
+                "alerts:1",
+                "alerts:2",
+                "nova-policy:1",
+                "nova-policy:2"
               ]
             }
           ]
@@ -17117,6 +18220,16 @@
                 "quill/0",
                 "quill-extension/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -17167,6 +18280,11 @@
                 "topaz/0",
                 "kestrel/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "kestrel:1",
+                "basalt:1"
               ]
             }
           ]
@@ -17228,6 +18346,15 @@
                 "security/0",
                 "contact/0",
                 "rollout/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "contact:1",
+                "contact:2",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3"
               ]
             }
           ]
@@ -17295,6 +18422,15 @@
                 "security/0",
                 "quill/0",
                 "quill-extension/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2"
               ]
             }
           ]
@@ -17363,6 +18499,15 @@
                 "mint/0",
                 "rollout/0",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "topaz:1"
               ]
             }
           ]
@@ -17427,6 +18572,14 @@
                 "nova/0",
                 "nova-policy/0",
                 "topaz/0"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:2",
+                "nova:3",
+                "nova-policy:1",
+                "nova-policy:2",
+                "topaz:1"
               ]
             }
           ]
@@ -17491,6 +18644,19 @@
                 "contact/0",
                 "rollout/0",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "contact:2",
+                "rollout:1",
+                "rollout:2",
+                "rollout:3",
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6"
               ]
             }
           ]
@@ -17555,6 +18721,14 @@
                 "quill/0",
                 "quill-extension/0",
                 "basalt/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "basalt:1"
               ]
             }
           ]
@@ -17609,6 +18783,17 @@
                 "noise-00/0",
                 "noise-01/0",
                 "noise-02/0"
+              ],
+              "candidate_ids": [
+                "noise-00:1",
+                "noise-00:2",
+                "noise-00:3",
+                "noise-01:1",
+                "noise-01:2",
+                "noise-01:3",
+                "noise-02:1",
+                "noise-02:2",
+                "noise-02:3"
               ]
             }
           ]
@@ -17667,6 +18852,15 @@
                 "security/0",
                 "mint/0",
                 "change-note/0"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "security:2",
+                "mint:1",
+                "mint:2",
+                "mint:3",
+                "change-note:1",
+                "change-note:2"
               ]
             }
           ]
@@ -17739,6 +18933,16 @@
                 "quill/0",
                 "quill-extension/0",
                 "mint/0"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:2",
+                "quill:3",
+                "quill-extension:1",
+                "quill-extension:2",
+                "mint:1",
+                "mint:2",
+                "mint:3"
               ]
             }
           ]
@@ -17801,6 +19005,18 @@
                 "atlas/0",
                 "saffron/0",
                 "saffron-alias/0"
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "atlas:2",
+                "atlas:3",
+                "atlas:4",
+                "atlas:5",
+                "atlas:6",
+                "saffron:1",
+                "saffron:2",
+                "saffron-alias:1",
+                "saffron-alias:2"
               ]
             }
           ]
@@ -17878,6 +19094,16 @@
                 "noise-01/1",
                 "noise-02/1",
                 "noise-03/1"
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "rollout:3",
+                "mint:3",
+                "quill:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2"
               ]
             }
           ]
@@ -17953,6 +19179,16 @@
                 "noise-02/1",
                 "noise-03/1",
                 "noise-04/1"
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "quill:3",
+                "mint:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2"
               ]
             }
           ]
@@ -18028,6 +19264,16 @@
                 "noise-04/1",
                 "noise-05/1",
                 "noise-06/1"
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2",
+                "noise-05:2",
+                "noise-06:2"
               ]
             }
           ]
@@ -18103,6 +19349,16 @@
                 "noise-02/1",
                 "noise-03/1",
                 "noise-04/1"
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2"
               ]
             }
           ]
@@ -18178,6 +19434,16 @@
                 "rollout/1",
                 "atlas/2",
                 "contact/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1",
+                "atlas:1",
+                "atlas:5",
+                "rollout:2",
+                "atlas:3",
+                "contact:1"
               ]
             }
           ]
@@ -18253,6 +19519,16 @@
                 "nova/1",
                 "saffron-alias/0",
                 "saffron/0"
+              ],
+              "candidate_ids": [
+                "alerts:1",
+                "saffron-alias:2",
+                "nova-policy:1",
+                "nova:1",
+                "nova:3",
+                "nova:2",
+                "saffron-alias:1",
+                "saffron:1"
               ]
             }
           ]
@@ -18328,6 +19604,16 @@
                 "noise-03/1",
                 "noise-04/1",
                 "noise-05/1"
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2",
+                "noise-05:2"
               ]
             }
           ]
@@ -18403,6 +19689,16 @@
                 "noise-02/1",
                 "noise-03/1",
                 "noise-04/1"
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2"
               ]
             }
           ]
@@ -18479,6 +19775,16 @@
                 "contact/0",
                 "atlas/1",
                 "rollout/2"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "atlas:1",
+                "atlas:5",
+                "rollout:2",
+                "atlas:3",
+                "contact:1",
+                "atlas:2",
+                "rollout:3"
               ]
             }
           ]
@@ -18555,6 +19861,16 @@
                 "nova/2",
                 "mint/1",
                 "nova/1"
+              ],
+              "candidate_ids": [
+                "security:1",
+                "quill:1",
+                "quill:3",
+                "quill:2",
+                "quill-extension:1",
+                "nova:3",
+                "mint:2",
+                "nova:2"
               ]
             }
           ]
@@ -18632,6 +19948,16 @@
                 "noise-00/1",
                 "noise-01/1",
                 "noise-02/1"
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:3",
+                "topaz:1",
+                "basalt:1",
+                "emergency:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2"
               ]
             }
           ]
@@ -18709,6 +20035,16 @@
                 "noise-01/1",
                 "noise-02/1",
                 "noise-03/1"
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:3",
+                "nova:2",
+                "nova-policy:1",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2"
               ]
             }
           ]
@@ -18786,6 +20122,16 @@
                 "noise-01/1",
                 "atlas/0",
                 "atlas/4"
+              ],
+              "candidate_ids": [
+                "contact:1",
+                "topaz:1",
+                "basalt:1",
+                "emergency:3",
+                "noise-00:2",
+                "noise-01:2",
+                "atlas:1",
+                "atlas:5"
               ]
             }
           ]
@@ -18863,6 +20209,16 @@
                 "noise-02/1",
                 "noise-03/1",
                 "noise-04/1"
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "topaz:1",
+                "basalt:1",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2"
               ]
             }
           ]
@@ -18934,6 +20290,16 @@
                 "noise-03/1",
                 "noise-04/1",
                 "noise-05/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2",
+                "noise-05:2"
               ]
             }
           ]
@@ -19005,6 +20371,16 @@
                 "rollout/1",
                 "mint/1",
                 "atlas/0"
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1",
+                "mint:1",
+                "mint:3",
+                "rollout:2",
+                "mint:2",
+                "atlas:1"
               ]
             }
           ]
@@ -19082,6 +20458,16 @@
                 "noise-02/1",
                 "noise-03/1",
                 "noise-04/1"
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2"
               ]
             }
           ]
@@ -19153,6 +20539,16 @@
                 "noise-03/1",
                 "noise-04/1",
                 "noise-05/1"
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2",
+                "noise-01:2",
+                "noise-02:2",
+                "noise-03:2",
+                "noise-04:2",
+                "noise-05:2"
               ]
             }
           ]
@@ -19197,7 +20593,21 @@
                 "atlas/4",
                 "rollout/2",
                 "mint/2"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:5",
+                "rollout:3",
+                "mint:3"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "code",
+                "next_entity": "ax-17",
+                "sources": [
+                  "atlas:5"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19239,7 +20649,21 @@
                 "nova/2",
                 "quill/2",
                 "mint/2"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:3",
+                "quill:3",
+                "mint:3"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "code",
+                "next_entity": "nv-44",
+                "sources": [
+                  "nova:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19281,7 +20705,21 @@
                 "mint/1",
                 "noise-00/1",
                 "noise-01/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:2",
+                "noise-00:2",
+                "noise-01:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "retry",
+                "next_entity": "36 minutes",
+                "sources": [
+                  "mint:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19323,7 +20761,21 @@
                 "basalt/0",
                 "topaz/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "basalt:1",
+                "topaz:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "basalt",
+                "relation": "channel",
+                "next_entity": "#basalt-watch",
+                "sources": [
+                  "basalt:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19365,7 +20817,21 @@
                 "atlas/2",
                 "mint/1",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:3",
+                "mint:2",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "retry",
+                "next_entity": "14 minutes",
+                "sources": [
+                  "atlas:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19407,7 +20873,21 @@
                 "nova/1",
                 "quill/1",
                 "mint/1"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:2",
+                "quill:2",
+                "mint:2"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "retry",
+                "next_entity": "22 minutes",
+                "sources": [
+                  "nova:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19449,7 +20929,21 @@
                 "quill/2",
                 "mint/2",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:3",
+                "mint:3",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "code",
+                "next_entity": "ql-82",
+                "sources": [
+                  "quill:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19491,7 +20985,21 @@
                 "topaz/0",
                 "basalt/0",
                 "emergency/2"
-              ]
+              ],
+              "candidate_ids": [
+                "topaz:1",
+                "basalt:1",
+                "emergency:3"
+              ],
+              "observation": {
+                "entity": "topaz",
+                "relation": "channel",
+                "next_entity": "#topaz-triage",
+                "sources": [
+                  "topaz:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19534,7 +21042,21 @@
                 "atlas/0",
                 "mint/0",
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "mint:1",
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19577,7 +21099,21 @@
                 "quill/0",
                 "quill/2",
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:3",
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19621,7 +21157,21 @@
                 "mint/0",
                 "mint/2",
                 "rollout/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:1",
+                "mint:3",
+                "rollout:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "uses",
+                "next_entity": "kestrel",
+                "sources": [
+                  "mint:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19665,7 +21215,21 @@
                 "nova/0",
                 "nova/2",
                 "nova/1"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:1",
+                "nova:3",
+                "nova:2"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "uses",
+                "next_entity": "juniper",
+                "sources": [
+                  "nova:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19709,7 +21273,21 @@
                 "atlas/0",
                 "mint/0",
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1",
+                "mint:1",
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19753,7 +21331,21 @@
                 "quill/0",
                 "quill/2",
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1",
+                "quill:3",
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -19799,7 +21391,19 @@
                 "quill/1",
                 "quill-extension/0",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "vega",
+                "relation": "retry",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -19845,7 +21449,19 @@
                 "security/1",
                 "security/0",
                 "change-note/0"
-              ]
+              ],
+              "candidate_ids": [
+                "security:2",
+                "security:1",
+                "change-note:1"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "key",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -19897,7 +21513,22 @@
                 "quill/1",
                 "quill-extension/0",
                 "mint/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2",
+                "quill-extension:1",
+                "mint:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "retry",
+                "next_entity": null,
+                "sources": [
+                  "quill:2",
+                  "quill-extension:1"
+                ],
+                "distinct_values": 2
+              }
             }
           ]
         }
@@ -19943,7 +21574,19 @@
                 "mint/2",
                 "quill/2",
                 "noise-00/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:3",
+                "quill:3",
+                "noise-00:2"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "code",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -19985,7 +21628,19 @@
               "cached": false,
               "chunks": [
                 "atlas/4"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:5"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "code",
+                "next_entity": "ax-17",
+                "sources": [
+                  "atlas:5"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20025,7 +21680,19 @@
               "cached": false,
               "chunks": [
                 "nova/2"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:3"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "code",
+                "next_entity": "nv-44",
+                "sources": [
+                  "nova:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20065,7 +21732,19 @@
               "cached": false,
               "chunks": [
                 "mint/1"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "retry",
+                "next_entity": "36 minutes",
+                "sources": [
+                  "mint:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20105,7 +21784,19 @@
               "cached": false,
               "chunks": [
                 "basalt/0"
-              ]
+              ],
+              "candidate_ids": [
+                "basalt:1"
+              ],
+              "observation": {
+                "entity": "basalt",
+                "relation": "channel",
+                "next_entity": "#basalt-watch",
+                "sources": [
+                  "basalt:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20145,7 +21836,19 @@
               "cached": false,
               "chunks": [
                 "atlas/2"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:3"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "retry",
+                "next_entity": "14 minutes",
+                "sources": [
+                  "atlas:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20185,7 +21888,19 @@
               "cached": false,
               "chunks": [
                 "nova/1"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:2"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "retry",
+                "next_entity": "22 minutes",
+                "sources": [
+                  "nova:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20225,7 +21940,19 @@
               "cached": false,
               "chunks": [
                 "quill/2"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:3"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "code",
+                "next_entity": "ql-82",
+                "sources": [
+                  "quill:3"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20265,7 +21992,19 @@
               "cached": false,
               "chunks": [
                 "topaz/0"
-              ]
+              ],
+              "candidate_ids": [
+                "topaz:1"
+              ],
+              "observation": {
+                "entity": "topaz",
+                "relation": "channel",
+                "next_entity": "#topaz-triage",
+                "sources": [
+                  "topaz:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20311,7 +22050,19 @@
               "cached": false,
               "chunks": [
                 "atlas/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20320,7 +22071,19 @@
               "cached": false,
               "chunks": [
                 "saffron/0"
-              ]
+              ],
+              "candidate_ids": [
+                "saffron:1"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "saffron:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20366,7 +22129,19 @@
               "cached": false,
               "chunks": [
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20375,7 +22150,19 @@
               "cached": false,
               "chunks": [
                 "cedar/0"
-              ]
+              ],
+              "candidate_ids": [
+                "cedar:1"
+              ],
+              "observation": {
+                "entity": "cedar",
+                "relation": "owner",
+                "next_entity": "basalt",
+                "sources": [
+                  "cedar:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20427,7 +22214,19 @@
               "cached": false,
               "chunks": [
                 "mint/0"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:1"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "uses",
+                "next_entity": "kestrel",
+                "sources": [
+                  "mint:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20436,7 +22235,19 @@
               "cached": false,
               "chunks": [
                 "kestrel/0"
-              ]
+              ],
+              "candidate_ids": [
+                "kestrel:1"
+              ],
+              "observation": {
+                "entity": "kestrel",
+                "relation": "owner",
+                "next_entity": "topaz",
+                "sources": [
+                  "kestrel:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20445,7 +22256,19 @@
               "cached": true,
               "chunks": [
                 "topaz/0"
-              ]
+              ],
+              "candidate_ids": [
+                "topaz:1"
+              ],
+              "observation": {
+                "entity": "topaz",
+                "relation": "channel",
+                "next_entity": "#topaz-triage",
+                "sources": [
+                  "topaz:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20497,7 +22320,19 @@
               "cached": false,
               "chunks": [
                 "nova/0"
-              ]
+              ],
+              "candidate_ids": [
+                "nova:1"
+              ],
+              "observation": {
+                "entity": "nova",
+                "relation": "uses",
+                "next_entity": "juniper",
+                "sources": [
+                  "nova:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20506,7 +22341,19 @@
               "cached": false,
               "chunks": [
                 "juniper/0"
-              ]
+              ],
+              "candidate_ids": [
+                "juniper:1"
+              ],
+              "observation": {
+                "entity": "juniper",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "juniper:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20515,7 +22362,19 @@
               "cached": false,
               "chunks": [
                 "indigo/0"
-              ]
+              ],
+              "candidate_ids": [
+                "indigo:1"
+              ],
+              "observation": {
+                "entity": "indigo",
+                "relation": "channel",
+                "next_entity": "#indigo-duty",
+                "sources": [
+                  "indigo:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20567,7 +22426,19 @@
               "cached": true,
               "chunks": [
                 "atlas/0"
-              ]
+              ],
+              "candidate_ids": [
+                "atlas:1"
+              ],
+              "observation": {
+                "entity": "atlas",
+                "relation": "uses",
+                "next_entity": "saffron",
+                "sources": [
+                  "atlas:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20576,7 +22447,19 @@
               "cached": true,
               "chunks": [
                 "saffron/0"
-              ]
+              ],
+              "candidate_ids": [
+                "saffron:1"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "owner",
+                "next_entity": "indigo",
+                "sources": [
+                  "saffron:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20585,7 +22468,19 @@
               "cached": true,
               "chunks": [
                 "indigo/0"
-              ]
+              ],
+              "candidate_ids": [
+                "indigo:1"
+              ],
+              "observation": {
+                "entity": "indigo",
+                "relation": "channel",
+                "next_entity": "#indigo-duty",
+                "sources": [
+                  "indigo:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20637,7 +22532,19 @@
               "cached": true,
               "chunks": [
                 "quill/0"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:1"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "uses",
+                "next_entity": "cedar",
+                "sources": [
+                  "quill:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20646,7 +22553,19 @@
               "cached": true,
               "chunks": [
                 "cedar/0"
-              ]
+              ],
+              "candidate_ids": [
+                "cedar:1"
+              ],
+              "observation": {
+                "entity": "cedar",
+                "relation": "owner",
+                "next_entity": "basalt",
+                "sources": [
+                  "cedar:1"
+                ],
+                "distinct_values": 1
+              }
             },
             {
               "step": "search",
@@ -20655,7 +22574,19 @@
               "cached": true,
               "chunks": [
                 "basalt/0"
-              ]
+              ],
+              "candidate_ids": [
+                "basalt:1"
+              ],
+              "observation": {
+                "entity": "basalt",
+                "relation": "channel",
+                "next_entity": "#basalt-watch",
+                "sources": [
+                  "basalt:1"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20691,7 +22622,17 @@
               "cached": false,
               "chunks": [
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "vega",
+                "relation": "retry",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -20727,7 +22668,17 @@
               "cached": false,
               "chunks": [
                 "security/1"
-              ]
+              ],
+              "candidate_ids": [
+                "security:2"
+              ],
+              "observation": {
+                "entity": "mint",
+                "relation": "key",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }
@@ -20768,7 +22719,19 @@
               "cached": false,
               "chunks": [
                 "quill/1"
-              ]
+              ],
+              "candidate_ids": [
+                "quill:2"
+              ],
+              "observation": {
+                "entity": "quill",
+                "relation": "retry",
+                "next_entity": "18 minutes",
+                "sources": [
+                  "quill:2"
+                ],
+                "distinct_values": 1
+              }
             }
           ]
         }
@@ -20804,7 +22767,17 @@
               "cached": false,
               "chunks": [
                 "mint/2"
-              ]
+              ],
+              "candidate_ids": [
+                "mint:3"
+              ],
+              "observation": {
+                "entity": "saffron",
+                "relation": "code",
+                "next_entity": null,
+                "sources": [],
+                "distinct_values": 0
+              }
             }
           ]
         }

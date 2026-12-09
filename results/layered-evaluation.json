@@ -1,0 +1,1760 @@
+{
+  "fixture_cases": 18,
+  "diagnostic": "oracle is same reader with annotated evidence only",
+  "systems": {
+    "rerank": {
+      "grounded": 10,
+      "distributed": 0,
+      "guardrails": 4,
+      "answer_exact": 10,
+      "oracle_grounded": 18,
+      "trajectory_invalid": null,
+      "candidate_mrr": 0.7333333333333333,
+      "candidate_recall": 0.6444444444444445,
+      "context_recall": 0.6444444444444445,
+      "search_calls": 18,
+      "median_units": 25.0,
+      "errors": {
+        "candidate_miss": 8
+      },
+      "rows": [
+        {
+          "case": "s1",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 27,
+          "trajectory": null,
+          "gold": [
+            "atlas:5"
+          ],
+          "candidate_ids": [
+            "atlas:5",
+            "rollout:3",
+            "mint:3"
+          ],
+          "context_ids": [
+            "atlas:5",
+            "rollout:3",
+            "mint:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:5"
+          ]
+        },
+        {
+          "case": "s2",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 21,
+          "trajectory": null,
+          "gold": [
+            "nova:3"
+          ],
+          "candidate_ids": [
+            "nova:3",
+            "quill:3",
+            "mint:3"
+          ],
+          "context_ids": [
+            "nova:3",
+            "quill:3",
+            "mint:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:3"
+          ]
+        },
+        {
+          "case": "s3",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 34,
+          "trajectory": null,
+          "gold": [
+            "mint:2"
+          ],
+          "candidate_ids": [
+            "mint:2",
+            "noise-00:2",
+            "noise-01:2"
+          ],
+          "context_ids": [
+            "mint:2",
+            "noise-00:2",
+            "noise-01:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "mint:2"
+          ]
+        },
+        {
+          "case": "s4",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 25,
+          "trajectory": null,
+          "gold": [
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "basalt:1",
+            "topaz:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "basalt:1",
+            "topaz:1",
+            "emergency:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "basalt:1"
+          ]
+        },
+        {
+          "case": "s5",
+          "slice": "concentrated",
+          "candidate_recall": 0.0,
+          "context_recall": 0.0,
+          "candidate_rr": 0.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 31,
+          "trajectory": null,
+          "gold": [
+            "atlas:3"
+          ],
+          "candidate_ids": [
+            "alerts:1",
+            "saffron-alias:2",
+            "nova-policy:1"
+          ],
+          "context_ids": [
+            "alerts:1",
+            "saffron-alias:2",
+            "nova-policy:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "s6",
+          "slice": "concentrated",
+          "candidate_recall": 0.0,
+          "context_recall": 0.0,
+          "candidate_rr": 0.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 31,
+          "trajectory": null,
+          "gold": [
+            "nova:2"
+          ],
+          "candidate_ids": [
+            "alerts:1",
+            "saffron-alias:2",
+            "nova-policy:1"
+          ],
+          "context_ids": [
+            "alerts:1",
+            "saffron-alias:2",
+            "nova-policy:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "s7",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 27,
+          "trajectory": null,
+          "gold": [
+            "quill:3"
+          ],
+          "candidate_ids": [
+            "quill:3",
+            "mint:3",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "quill:3",
+            "mint:3",
+            "noise-00:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:3"
+          ]
+        },
+        {
+          "case": "s8",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 25,
+          "trajectory": null,
+          "gold": [
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "topaz:1",
+            "basalt:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "topaz:1",
+            "basalt:1",
+            "emergency:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "topaz:1"
+          ]
+        },
+        {
+          "case": "d1",
+          "slice": "distributed",
+          "candidate_recall": 0.5,
+          "context_recall": 0.5,
+          "candidate_rr": 0.5,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 22,
+          "trajectory": null,
+          "gold": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "candidate_ids": [
+            "security:1",
+            "atlas:1",
+            "atlas:5"
+          ],
+          "context_ids": [
+            "security:1",
+            "atlas:1",
+            "atlas:5"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": [
+            "atlas:1"
+          ]
+        },
+        {
+          "case": "d2",
+          "slice": "distributed",
+          "candidate_recall": 0.5,
+          "context_recall": 0.5,
+          "candidate_rr": 0.5,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 22,
+          "trajectory": null,
+          "gold": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "candidate_ids": [
+            "security:1",
+            "quill:1",
+            "quill:3"
+          ],
+          "context_ids": [
+            "security:1",
+            "quill:1",
+            "quill:3"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": [
+            "quill:1"
+          ]
+        },
+        {
+          "case": "d3",
+          "slice": "distributed",
+          "candidate_recall": 0.6666666666666666,
+          "context_recall": 0.6666666666666666,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "mint:1",
+            "mint:3",
+            "topaz:1"
+          ],
+          "context_ids": [
+            "mint:1",
+            "mint:3",
+            "topaz:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": [
+            "mint:1"
+          ]
+        },
+        {
+          "case": "d4",
+          "slice": "distributed",
+          "candidate_recall": 0.3333333333333333,
+          "context_recall": 0.3333333333333333,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 20,
+          "trajectory": null,
+          "gold": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "nova:1",
+            "nova:3",
+            "nova:2"
+          ],
+          "context_ids": [
+            "nova:1",
+            "nova:3",
+            "nova:2"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": [
+            "nova:1"
+          ]
+        },
+        {
+          "case": "d5",
+          "slice": "distributed",
+          "candidate_recall": 0.0,
+          "context_recall": 0.0,
+          "candidate_rr": 0.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 24,
+          "trajectory": null,
+          "gold": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "contact:1",
+            "topaz:1",
+            "basalt:1"
+          ],
+          "context_ids": [
+            "contact:1",
+            "topaz:1",
+            "basalt:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "d6",
+          "slice": "distributed",
+          "candidate_recall": 0.6666666666666666,
+          "context_recall": 0.6666666666666666,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": false,
+          "grounded": false,
+          "failure": "candidate_miss",
+          "search_calls": 1,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "quill:1",
+            "topaz:1",
+            "basalt:1"
+          ],
+          "context_ids": [
+            "quill:1",
+            "topaz:1",
+            "basalt:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": [
+            "quill:1"
+          ]
+        },
+        {
+          "case": "n1",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 29,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "noise-00:2"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n2",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 37,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [
+            "security:2",
+            "security:1",
+            "change-note:1"
+          ],
+          "context_ids": [
+            "security:2",
+            "security:1",
+            "change-note:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n3",
+          "slice": "guardrail",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 24,
+          "trajectory": null,
+          "gold": [
+            "quill:2",
+            "quill-extension:1"
+          ],
+          "candidate_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "mint:2"
+          ],
+          "context_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "mint:2"
+          ],
+          "answer_status": "conflict",
+          "citations": [
+            "quill:2",
+            "quill-extension:1"
+          ]
+        },
+        {
+          "case": "n4",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 27,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [
+            "mint:3",
+            "quill:3",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "mint:3",
+            "quill:3",
+            "noise-00:2"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        }
+      ]
+    },
+    "adaptive": {
+      "grounded": 18,
+      "distributed": 6,
+      "guardrails": 4,
+      "answer_exact": 18,
+      "oracle_grounded": 18,
+      "trajectory_invalid": 0,
+      "candidate_mrr": 1.0,
+      "candidate_recall": 1.0,
+      "context_recall": 1.0,
+      "search_calls": 28,
+      "median_units": 12.0,
+      "errors": {},
+      "rows": [
+        {
+          "case": "s1",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 7,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "atlas:5"
+          ],
+          "candidate_ids": [
+            "atlas:5",
+            "rollout:3",
+            "mint:3"
+          ],
+          "context_ids": [
+            "atlas:5"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:5"
+          ]
+        },
+        {
+          "case": "s2",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 7,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "nova:3"
+          ],
+          "candidate_ids": [
+            "nova:3",
+            "quill:3",
+            "mint:3"
+          ],
+          "context_ids": [
+            "nova:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:3"
+          ]
+        },
+        {
+          "case": "s3",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 8,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "mint:2"
+          ],
+          "candidate_ids": [
+            "mint:2",
+            "noise-00:2",
+            "noise-01:2"
+          ],
+          "context_ids": [
+            "mint:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "mint:2"
+          ]
+        },
+        {
+          "case": "s4",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 7,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "basalt:1",
+            "topaz:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "basalt:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "basalt:1"
+          ]
+        },
+        {
+          "case": "s5",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 8,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "atlas:3"
+          ],
+          "candidate_ids": [
+            "atlas:3",
+            "mint:2",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "atlas:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:3"
+          ]
+        },
+        {
+          "case": "s6",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 8,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "nova:2"
+          ],
+          "candidate_ids": [
+            "nova:2",
+            "quill:2",
+            "mint:2"
+          ],
+          "context_ids": [
+            "nova:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:2"
+          ]
+        },
+        {
+          "case": "s7",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 7,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "quill:3"
+          ],
+          "candidate_ids": [
+            "quill:3",
+            "mint:3",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "quill:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:3"
+          ]
+        },
+        {
+          "case": "s8",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 7,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "topaz:1",
+            "basalt:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "topaz:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "topaz:1"
+          ]
+        },
+        {
+          "case": "d1",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 2,
+          "units": 12,
+          "trajectory": {
+            "calls": 2,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "candidate_ids": [
+            "atlas:1",
+            "mint:1",
+            "quill:1",
+            "saffron:1",
+            "saffron-alias:1"
+          ],
+          "context_ids": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:1",
+            "saffron:1"
+          ]
+        },
+        {
+          "case": "d2",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 2,
+          "units": 12,
+          "trajectory": {
+            "calls": 2,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "candidate_ids": [
+            "quill:1",
+            "quill:3",
+            "quill:2",
+            "cedar:1",
+            "kestrel:1"
+          ],
+          "context_ids": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:1",
+            "cedar:1"
+          ]
+        },
+        {
+          "case": "d3",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 3,
+          "units": 19,
+          "trajectory": {
+            "calls": 3,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "mint:1",
+            "mint:3",
+            "rollout:2",
+            "kestrel:1",
+            "saffron:1",
+            "topaz:1",
+            "basalt:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ]
+        },
+        {
+          "case": "d4",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 3,
+          "units": 19,
+          "trajectory": {
+            "calls": 3,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "nova:1",
+            "nova:3",
+            "nova:2",
+            "juniper:1",
+            "cedar:1",
+            "indigo:1",
+            "saffron:1"
+          ],
+          "context_ids": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ]
+        },
+        {
+          "case": "d5",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 3,
+          "units": 19,
+          "trajectory": {
+            "calls": 3,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "atlas:1",
+            "mint:1",
+            "quill:1",
+            "saffron:1",
+            "saffron-alias:1",
+            "indigo:1",
+            "juniper:1"
+          ],
+          "context_ids": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ]
+        },
+        {
+          "case": "d6",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 3,
+          "units": 19,
+          "trajectory": {
+            "calls": 3,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "quill:1",
+            "quill:3",
+            "quill:2",
+            "cedar:1",
+            "kestrel:1",
+            "basalt:1",
+            "topaz:1",
+            "emergency:3"
+          ],
+          "context_ids": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ]
+        },
+        {
+          "case": "n1",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 29,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [],
+          "candidate_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "noise-00:2"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n2",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 37,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [],
+          "candidate_ids": [
+            "security:2",
+            "security:1",
+            "change-note:1"
+          ],
+          "context_ids": [
+            "security:2",
+            "security:1",
+            "change-note:1"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n3",
+          "slice": "guardrail",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 24,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [
+            "quill:2",
+            "quill-extension:1"
+          ],
+          "candidate_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "mint:2"
+          ],
+          "context_ids": [
+            "quill:2",
+            "quill-extension:1",
+            "mint:2"
+          ],
+          "answer_status": "conflict",
+          "citations": [
+            "quill:2",
+            "quill-extension:1"
+          ]
+        },
+        {
+          "case": "n4",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 1,
+          "units": 27,
+          "trajectory": {
+            "calls": 1,
+            "errors": [],
+            "duplicate": 0
+          },
+          "gold": [],
+          "candidate_ids": [
+            "mint:3",
+            "quill:3",
+            "noise-00:2"
+          ],
+          "context_ids": [
+            "mint:3",
+            "quill:3",
+            "noise-00:2"
+          ],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        }
+      ]
+    },
+    "graph": {
+      "grounded": 18,
+      "distributed": 6,
+      "guardrails": 4,
+      "answer_exact": 18,
+      "oracle_grounded": 18,
+      "trajectory_invalid": null,
+      "candidate_mrr": 1.0,
+      "candidate_recall": 1.0,
+      "context_recall": 1.0,
+      "search_calls": 0,
+      "median_units": 8.0,
+      "errors": {},
+      "rows": [
+        {
+          "case": "s1",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 7,
+          "trajectory": null,
+          "gold": [
+            "atlas:5"
+          ],
+          "candidate_ids": [
+            "atlas:5"
+          ],
+          "context_ids": [
+            "atlas:5"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:5"
+          ]
+        },
+        {
+          "case": "s2",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 7,
+          "trajectory": null,
+          "gold": [
+            "nova:3"
+          ],
+          "candidate_ids": [
+            "nova:3"
+          ],
+          "context_ids": [
+            "nova:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:3"
+          ]
+        },
+        {
+          "case": "s3",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 8,
+          "trajectory": null,
+          "gold": [
+            "mint:2"
+          ],
+          "candidate_ids": [
+            "mint:2"
+          ],
+          "context_ids": [
+            "mint:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "mint:2"
+          ]
+        },
+        {
+          "case": "s4",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 7,
+          "trajectory": null,
+          "gold": [
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "basalt:1"
+          ],
+          "context_ids": [
+            "basalt:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "basalt:1"
+          ]
+        },
+        {
+          "case": "s5",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 8,
+          "trajectory": null,
+          "gold": [
+            "atlas:3"
+          ],
+          "candidate_ids": [
+            "atlas:3"
+          ],
+          "context_ids": [
+            "atlas:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:3"
+          ]
+        },
+        {
+          "case": "s6",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 8,
+          "trajectory": null,
+          "gold": [
+            "nova:2"
+          ],
+          "candidate_ids": [
+            "nova:2"
+          ],
+          "context_ids": [
+            "nova:2"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:2"
+          ]
+        },
+        {
+          "case": "s7",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 7,
+          "trajectory": null,
+          "gold": [
+            "quill:3"
+          ],
+          "candidate_ids": [
+            "quill:3"
+          ],
+          "context_ids": [
+            "quill:3"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:3"
+          ]
+        },
+        {
+          "case": "s8",
+          "slice": "concentrated",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 7,
+          "trajectory": null,
+          "gold": [
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "topaz:1"
+          ],
+          "context_ids": [
+            "topaz:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "topaz:1"
+          ]
+        },
+        {
+          "case": "d1",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 12,
+          "trajectory": null,
+          "gold": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "candidate_ids": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "context_ids": [
+            "atlas:1",
+            "saffron:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:1",
+            "saffron:1"
+          ]
+        },
+        {
+          "case": "d2",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 12,
+          "trajectory": null,
+          "gold": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "candidate_ids": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "context_ids": [
+            "quill:1",
+            "cedar:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:1",
+            "cedar:1"
+          ]
+        },
+        {
+          "case": "d3",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "candidate_ids": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "context_ids": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "mint:1",
+            "kestrel:1",
+            "topaz:1"
+          ]
+        },
+        {
+          "case": "d4",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "context_ids": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "nova:1",
+            "juniper:1",
+            "indigo:1"
+          ]
+        },
+        {
+          "case": "d5",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "candidate_ids": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "context_ids": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "atlas:1",
+            "saffron:1",
+            "indigo:1"
+          ]
+        },
+        {
+          "case": "d6",
+          "slice": "distributed",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 19,
+          "trajectory": null,
+          "gold": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "candidate_ids": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "context_ids": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ],
+          "answer_status": "supported",
+          "citations": [
+            "quill:1",
+            "cedar:1",
+            "basalt:1"
+          ]
+        },
+        {
+          "case": "n1",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 0,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [],
+          "context_ids": [],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n2",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 0,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [],
+          "context_ids": [],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        },
+        {
+          "case": "n3",
+          "slice": "guardrail",
+          "candidate_recall": 1.0,
+          "context_recall": 1.0,
+          "candidate_rr": 1.0,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 16,
+          "trajectory": null,
+          "gold": [
+            "quill:2",
+            "quill-extension:1"
+          ],
+          "candidate_ids": [
+            "quill:2",
+            "quill-extension:1"
+          ],
+          "context_ids": [
+            "quill:2",
+            "quill-extension:1"
+          ],
+          "answer_status": "conflict",
+          "citations": [
+            "quill:2",
+            "quill-extension:1"
+          ]
+        },
+        {
+          "case": "n4",
+          "slice": "guardrail",
+          "candidate_recall": null,
+          "context_recall": null,
+          "candidate_rr": null,
+          "oracle_grounded": true,
+          "exact": true,
+          "grounded": true,
+          "failure": null,
+          "search_calls": 0,
+          "units": 0,
+          "trajectory": null,
+          "gold": [],
+          "candidate_ids": [],
+          "context_ids": [],
+          "answer_status": "insufficient-evidence",
+          "citations": []
+        }
+      ]
+    }
+  },
+  "mutation": null,
+  "gate_failures": []
+}

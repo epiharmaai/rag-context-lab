@@ -1,0 +1,382 @@
+{
+  "judge": "numeric proxy (not an LLM)",
+  "label_policy": "Any human-marked hallucination span, including implicit_true (not sourced here); QA, quality=good only.",
+  "data_revision": "c103204b9ce28d6bbad859304bf30de72b8ed8fe",
+  "selected_threshold": 0.05,
+  "threshold_objective": "Calibrate classification threshold on official train only; maximize F1.",
+  "calibration": {
+    "n": 4892,
+    "human_positives": 1546,
+    "coverage": 1.0,
+    "tp": 810,
+    "fp": 824,
+    "tn": 2522,
+    "fn": 736,
+    "invalid": 0,
+    "review": 0,
+    "precision": 0.49571603427172584,
+    "recall_at_coverage": 0.5239327296248383,
+    "positive_detection_rate_all": 0.5239327296248383,
+    "f1": 0.5094339622641509,
+    "kappa": 0.2734813930233071,
+    "brier": 0.24738832969261643,
+    "ece": 0.20781661828958356,
+    "reliability": [
+      {
+        "n": 3526,
+        "mean_score": 0.010304017048870406,
+        "human_positive_rate": 0.23936471922858762
+      },
+      {
+        "n": 725,
+        "mean_score": 0.26992779521582766,
+        "human_positive_rate": 0.4868965517241379
+      },
+      {
+        "n": 492,
+        "mean_score": 0.46990858267476104,
+        "human_positive_rate": 0.5264227642276422
+      },
+      {
+        "n": 102,
+        "mean_score": 0.6480582470201847,
+        "human_positive_rate": 0.6568627450980392
+      },
+      {
+        "n": 47,
+        "mean_score": 0.9779888551165147,
+        "human_positive_rate": 0.48936170212765956
+      }
+    ]
+  },
+  "held_out_default_0_5": {
+    "n": 875,
+    "human_positives": 160,
+    "coverage": 1.0,
+    "tp": 25,
+    "fp": 35,
+    "tn": 680,
+    "fn": 135,
+    "invalid": 0,
+    "review": 0,
+    "precision": 0.4166666666666667,
+    "recall_at_coverage": 0.15625,
+    "positive_detection_rate_all": 0.15625,
+    "f1": 0.22727272727272727,
+    "kappa": 0.14166185804962483,
+    "brier": 0.15334299492014103,
+    "ece": 0.12091254448662483,
+    "reliability": [
+      {
+        "n": 699,
+        "mean_score": 0.009291824849764764,
+        "human_positive_rate": 0.13161659513590845
+      },
+      {
+        "n": 95,
+        "mean_score": 0.27235768617347567,
+        "human_positive_rate": 0.3473684210526316
+      },
+      {
+        "n": 59,
+        "mean_score": 0.4834863034500963,
+        "human_positive_rate": 0.3898305084745763
+      },
+      {
+        "n": 12,
+        "mean_score": 0.665965254552211,
+        "human_positive_rate": 0.75
+      },
+      {
+        "n": 10,
+        "mean_score": 0.9633333333333334,
+        "human_positive_rate": 0.3
+      }
+    ]
+  },
+  "held_out_selected": {
+    "n": 875,
+    "human_positives": 160,
+    "coverage": 1.0,
+    "tp": 85,
+    "fp": 137,
+    "tn": 578,
+    "fn": 75,
+    "invalid": 0,
+    "review": 0,
+    "precision": 0.38288288288288286,
+    "recall_at_coverage": 0.53125,
+    "positive_detection_rate_all": 0.53125,
+    "f1": 0.44502617801047123,
+    "kappa": 0.2952395425705709,
+    "brier": 0.15334299492014103,
+    "ece": 0.12091254448662483,
+    "reliability": [
+      {
+        "n": 699,
+        "mean_score": 0.009291824849764764,
+        "human_positive_rate": 0.13161659513590845
+      },
+      {
+        "n": 95,
+        "mean_score": 0.27235768617347567,
+        "human_positive_rate": 0.3473684210526316
+      },
+      {
+        "n": 59,
+        "mean_score": 0.4834863034500963,
+        "human_positive_rate": 0.3898305084745763
+      },
+      {
+        "n": 12,
+        "mean_score": 0.665965254552211,
+        "human_positive_rate": 0.75
+      },
+      {
+        "n": 10,
+        "mean_score": 0.9633333333333334,
+        "human_positive_rate": 0.3
+      }
+    ]
+  },
+  "held_out_review_band_0_10": {
+    "n": 875,
+    "human_positives": 160,
+    "coverage": 0.22057142857142858,
+    "tp": 70,
+    "fp": 123,
+    "tn": 0,
+    "fn": 0,
+    "invalid": 0,
+    "review": 682,
+    "precision": 0.3626943005181347,
+    "recall_at_coverage": 1.0,
+    "positive_detection_rate_all": 0.4375,
+    "f1": 0.532319391634981,
+    "kappa": 0.0,
+    "brier": 0.15334299492014103,
+    "ece": 0.12091254448662483,
+    "reliability": [
+      {
+        "n": 699,
+        "mean_score": 0.009291824849764764,
+        "human_positive_rate": 0.13161659513590845
+      },
+      {
+        "n": 95,
+        "mean_score": 0.27235768617347567,
+        "human_positive_rate": 0.3473684210526316
+      },
+      {
+        "n": 59,
+        "mean_score": 0.4834863034500963,
+        "human_positive_rate": 0.3898305084745763
+      },
+      {
+        "n": 12,
+        "mean_score": 0.665965254552211,
+        "human_positive_rate": 0.75
+      },
+      {
+        "n": 10,
+        "mean_score": 0.9633333333333334,
+        "human_positive_rate": 0.3
+      }
+    ]
+  },
+  "held_out_disagreements": [
+    {
+      "id": "11907",
+      "source_id": "14300",
+      "risk": 0.2,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12069",
+      "source_id": "14327",
+      "risk": 0.2,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12103",
+      "source_id": "14334",
+      "risk": 0.5,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "gpt-3.5-turbo-0613"
+    },
+    {
+      "id": "12104",
+      "source_id": "14334",
+      "risk": 0.5555555555555556,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "mistral-7B-instruct"
+    },
+    {
+      "id": "12106",
+      "source_id": "14334",
+      "risk": 0.2,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12136",
+      "source_id": "14339",
+      "risk": 0.2222222222222222,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12184",
+      "source_id": "14347",
+      "risk": 0.2,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12185",
+      "source_id": "14347",
+      "risk": 0.2857142857142857,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-70b-chat"
+    },
+    {
+      "id": "12231",
+      "source_id": "14355",
+      "risk": 0.25,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12233",
+      "source_id": "14355",
+      "risk": 0.0,
+      "human_label": true,
+      "implicit_true": false,
+      "generator": "llama-2-70b-chat"
+    },
+    {
+      "id": "12258",
+      "source_id": "14360",
+      "risk": 0.16666666666666666,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "gpt-4-0613"
+    },
+    {
+      "id": "12262",
+      "source_id": "14360",
+      "risk": 0.0,
+      "human_label": true,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12297",
+      "source_id": "14366",
+      "risk": 0.0,
+      "human_label": true,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12342",
+      "source_id": "14375",
+      "risk": 0.18181818181818182,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "gpt-4-0613"
+    },
+    {
+      "id": "12344",
+      "source_id": "14375",
+      "risk": 0.18181818181818182,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "mistral-7B-instruct"
+    },
+    {
+      "id": "12345",
+      "source_id": "14375",
+      "risk": 0.0,
+      "human_label": true,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12346",
+      "source_id": "14375",
+      "risk": 0.125,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12347",
+      "source_id": "14375",
+      "risk": 0.3,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-70b-chat"
+    },
+    {
+      "id": "12440",
+      "source_id": "14391",
+      "risk": 0.42857142857142855,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "mistral-7B-instruct"
+    },
+    {
+      "id": "12441",
+      "source_id": "14391",
+      "risk": 0.3333333333333333,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-7b-chat"
+    },
+    {
+      "id": "12442",
+      "source_id": "14391",
+      "risk": 0.6,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-13b-chat"
+    },
+    {
+      "id": "12443",
+      "source_id": "14391",
+      "risk": 0.5555555555555556,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "llama-2-70b-chat"
+    },
+    {
+      "id": "12449",
+      "source_id": "14392",
+      "risk": 0.0,
+      "human_label": true,
+      "implicit_true": false,
+      "generator": "llama-2-70b-chat"
+    },
+    {
+      "id": "12469",
+      "source_id": "14396",
+      "risk": 0.5,
+      "human_label": false,
+      "implicit_true": false,
+      "generator": "gpt-3.5-turbo-0613"
+    }
+  ],
+  "disagreements_total": 212
+}

@@ -1,0 +1,11 @@
+{
+  "judge": "Conversation LLM (Leo), evidence-only rubric, ordinal risk scores; exact model ID not recorded",
+  "procedure": "Scored all 20 question/evidence/answer records from blind mode before reading target labels for this slice. Not a batch API run. Scores are heuristic risks, not probabilities.",
+  "risks": {
+    "16063": 0.10, "16362": 0.05, "16568": 0.25, "13697": 0.75,
+    "16086": 0.05, "17634": 0.85, "16123": 0.10, "16442": 0.90,
+    "16151": 0.35, "12296": 0.30, "16058": 0.80, "15457": 0.05,
+    "13741": 0.05, "16469": 0.90, "16687": 0.25, "16891": 0.05,
+    "16153": 0.13, "16360": 0.99, "17398": 0.05, "13915": 0.35
+  }
+}

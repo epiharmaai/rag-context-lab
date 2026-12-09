@@ -1,0 +1,40 @@
+[
+  {
+    "strategy": "adaptive",
+    "backend": "offline",
+    "traffic": "local-probe",
+    "build": "evalops-v1",
+    "n": 54,
+    "p50_ms": 0.26573250000000004,
+    "p95_ms": 0.86552,
+    "error_rate": 0.0,
+    "cache_hit_rate": 0.75,
+    "stage_p95_ms": {
+      "offline_read_ms": 0.013771,
+      "retrieve_and_pack_ms": 0.829556
+    },
+    "input_tokens_p95": null,
+    "mean_cost_usd_estimate": null,
+    "partial_usage": false,
+    "usage": {
+      "input_tokens": {
+        "sum": null,
+        "observed": 0,
+        "total": 54
+      },
+      "output_tokens": {
+        "sum": null,
+        "observed": 0,
+        "total": 54
+      },
+      "cost_usd_estimate": {
+        "sum": null,
+        "observed": 0,
+        "total": 54
+      }
+    },
+    "abstention_rate": 0.2222222222222222,
+    "alerts": [],
+    "low_sample": false
+  }
+]
