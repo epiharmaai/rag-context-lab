@@ -1,0 +1,62 @@
+name: Evaluation regression gate
+description: Run a project evaluator, enforce a versioned metric policy, and upload the diagnostic report.
+inputs:
+  evaluator:
+    description: Workspace-relative Python script accepting --output PATH.
+    required: true
+  policy:
+    description: Workspace-relative v1 policy JSON file.
+    required: true
+  baseline:
+    description: Workspace-relative baseline metrics JSON for regression rules.
+    required: false
+    default: ''
+  timeout-seconds:
+    description: Evaluator subprocess timeout.
+    required: false
+    default: '120'
+  artifact-name:
+    description: Use a unique name per workflow job or matrix entry.
+    required: false
+    default: evaluation-report
+outputs:
+  passed:
+    description: Whether evaluation passed all gates.
+    value: ${{ steps.gate.outputs.passed }}
+  report-dir:
+    description: Local path to generated diagnostics.
+    value: ${{ steps.evaluate.outputs.report_dir }}
+runs:
+  using: composite
+  steps:
+    - name: Run evaluation
+      id: evaluate
+      shell: bash
+      env:
+        EVAL_ACTION_PATH: ${{ github.action_path }}
+        EVAL_ENTRY: ${{ inputs.evaluator }}
+        EVAL_TIMEOUT: ${{ inputs.timeout-seconds }}
+      run: python "$EVAL_ACTION_PATH/gate.py" run
+
+    - name: Compare metrics with baseline and policy
+      id: gate
+      shell: bash
+      env:
+        EVAL_ACTION_PATH: ${{ github.action_path }}
+        EVAL_POLICY: ${{ inputs.policy }}
+        EVAL_BASELINE: ${{ inputs.baseline }}
+        EVAL_REPORT_DIR: ${{ steps.evaluate.outputs.report_dir }}
+      run: python "$EVAL_ACTION_PATH/gate.py" gate
+
+    - name: Preserve the report even when the gate fails
+      if: ${{ always() && !cancelled() && steps.evaluate.outputs.report_dir != '' }}
+      uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+      with:
+        name: ${{ inputs.artifact-name }}
+        path: |
+          ${{ steps.evaluate.outputs.report_dir }}/execution.json
+          ${{ steps.evaluate.outputs.report_dir }}/metrics.json
+          ${{ steps.evaluate.outputs.report_dir }}/gate.json
+          ${{ steps.evaluate.outputs.report_dir }}/summary.md
+        if-no-files-found: error
+        retention-days: 7

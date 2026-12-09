@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "dataset": "rag-demo-v1-be0d30db219f726c44f877c51e70622ffc36325051b832a604d0fdc0788df1f9",
+  "rules": {
+    "all.grounded": {
+      "direction": "higher",
+      "min_n": 18,
+      "max_regression": 0,
+      "limit": 1
+    },
+    "distributed.grounded": {
+      "direction": "higher",
+      "min_n": 6,
+      "max_regression": 0,
+      "limit": 1
+    },
+    "guardrail.grounded": {
+      "direction": "higher",
+      "min_n": 4,
+      "max_regression": 0,
+      "limit": 1
+    },
+    "all.trajectory_valid": {
+      "direction": "higher",
+      "min_n": 18,
+      "max_regression": 0,
+      "limit": 1
+    },
+    "all.mean_search_calls": {
+      "direction": "lower",
+      "min_n": 18,
+      "max_regression": 0
+    }
+  }
+}

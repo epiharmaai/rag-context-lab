@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "dataset": "rag-demo-v1-be0d30db219f726c44f877c51e70622ffc36325051b832a604d0fdc0788df1f9",
+  "metrics": {
+    "all.grounded": {
+      "value": 1.0,
+      "n": 18
+    },
+    "distributed.grounded": {
+      "value": 1.0,
+      "n": 6
+    },
+    "guardrail.grounded": {
+      "value": 1.0,
+      "n": 4
+    },
+    "all.trajectory_valid": {
+      "value": 1.0,
+      "n": 18
+    },
+    "all.mean_search_calls": {
+      "value": 1.5555555555555556,
+      "n": 18
+    },
+    "case.s1.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s2.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s3.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s4.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s5.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s6.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s7.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.s8.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d1.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d2.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d3.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d4.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d5.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.d6.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.n1.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.n2.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.n3.grounded": {
+      "value": 1.0,
+      "n": 1
+    },
+    "case.n4.grounded": {
+      "value": 1.0,
+      "n": 1
+    }
+  }
+}
